@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blueostrichdrain.github.io/game-asset-compressor-tool-packs-game-assets/sitemap.xml
